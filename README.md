@@ -4,6 +4,13 @@ Este projeto foi desenvolvido como parte do **Challenge de Lógica de Programaç
 
 ---
 
+## 🌐 Projeto online
+
+1. Você pode acessar o projeto rodando diretamente no navegador:
+(https://leandroonobre.github.io/challenge_amigo_secreto_secret_santa/)
+
+---
+
 ## 📌 Funcionalidades
 
 - ✅ Adicionar nomes de participantes.

@@ -7,7 +7,7 @@ function adicionarAmigo() {
     let nome = input.value.trim();
 
     if (nome === '') {
-        alert('Por favor, digite um nome');
+        alert('Please enter a name');
         return;
     }
 

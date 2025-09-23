@@ -14,22 +14,22 @@
 <body>
     <main class="main-content">
         <header class="header-banner">
-            <h1 class="main-title">Secret🎅🏻Santa</h1>
+            <h1 class="main-title">🎄 Secret🎅🏻Santa 🎄</h1>
     
             <img src="assets/Grinch.jpeg" alt="Imagem do Grinch com gorro de Papai Noel" class="header-image">
         </header>
         
         <section class="input-section">
-            <h2 class="section-title">Digite o nome dos seus amigos</h2>
+            <h2 class="section-title">Enter your friends' names</h2>
             <div class="input-wrapper">
-                <input type="text" id="amigo" class="input-name" placeholder="Digite um nome">
-                <button class="button-add" onclick="adicionarAmigo()">Adicionar</button>
+                <input type="text" id="amigo" class="input-name" placeholder="Type a name">
+                <button class="button-add" onclick="adicionarAmigo()">Add</button>
             </div>
            
             <ul id="listaAmigos" class="name-list" aria-labelledby="listaAmigos" role="list"></ul>
             
             <div id="resultado" class="resultado" style="display: none;">
-                <h3>Amigo Sorteado!</h3>
+                <h3>🎅Selected Secret Santa!🎅</h3>
                 <p id="nome-sorteado" class="nome-sorteado"></p>
                 <div class="confetti-container" id="confetti-container"></div>
             </div>
@@ -37,10 +37,10 @@
             <div class="button-container">
                 <button class="button-draw" onclick="sortearAmigo()" aria-label="Sortear amigo secreto">
                     <img src="assets/play_circle_outline.png" alt="Ícone para sortear">
-                    Sortear amigo
+                    Selected Secret Santa
                 </button>
             </div>
-            <button class="button-clear" onclick="limparListas()">Novo sorteio</button>
+            <button class="button-clear" onclick="limparListas()">New Secret Santa Draw</button>
         </section>
     </main>
 
