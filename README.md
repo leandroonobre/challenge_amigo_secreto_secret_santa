@@ -68,10 +68,6 @@ amigo-secreto/
 
 Este projeto faz parte do programa **Oracle Next Education**, que promove o aprendizado baseado em desafios. Ao concluir este projeto, você pode:
 
-- Subir no GitHub.
-- Compartilhar no LinkedIn com as hashtags `#AluraLatam` e `#OracleNextEducation`.
-- Gerar seu certificado e badge.
-
 ---
 
 ## 📬 Contato
