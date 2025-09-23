@@ -28,7 +28,7 @@ Este projeto foi desenvolvido como parte do **Challenge de Lógica de Programaç
 
 ## 📷 Capturas de Tela
 
-> <img src="assets/printscreen.jpeg">
+> <img src="assets/printscreen.jpg">
 
 ---
 
