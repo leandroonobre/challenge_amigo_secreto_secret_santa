@@ -41,18 +41,10 @@ Este projeto foi desenvolvido como parte do **Challenge de Lógica de Programaç
 
 ## 🚀 Como Executar o Projeto
 
-1. Clone o repositório:
+1. Você pode acessar o projeto rodando diretamente no navegador:
 ```bash
-git clone https://github.com/leandroonobre/challenge_amigo_secreto_secret_santa.git
+[https://github.com/leandroonobre/challenge_amigo_secreto_secret_santa.git](https://leandroonobre.github.io/challenge_amigo_secreto_secret_santa/)
 ```
-
-2. Navegue até a pasta do projeto:
-```bash
-cd amigo-secreto
-```
-
-3. Abra o arquivo `index.html` no navegador.
-
 ---
 
 ## 📁 Estrutura de Arquivos
@@ -74,10 +66,6 @@ amigo-secreto/
 ## 🏆 Sobre o Challenge ONE
 
 Este projeto faz parte do programa **Oracle Next Education**, que promove o aprendizado baseado em desafios. Ao concluir este projeto, você pode:
-
-- Subir no GitHub.
-- Compartilhar no LinkedIn com as hashtags `#AluraLatam` e `#OracleNextEducation`.
-- Gerar seu certificado e badge.
 
 ---
 
