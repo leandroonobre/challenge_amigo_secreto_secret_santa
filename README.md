@@ -1,4 +1,4 @@
-# 🎅 Projeto: Amigo Secreto — Challenge ONE
+# Projeto: Amigo Secreto (🎄 Secret🎅🏻Santa 🎄)  — Challenge ONE
 
 Este projeto foi desenvolvido como parte do **Challenge de Lógica de Programação** do programa **Oracle Next Education (ONE)** em parceria com a **Alura**. O objetivo é aplicar conceitos fundamentais de lógica de programação utilizando **JavaScript**, com foco em manipulação de dados, funções, listas e condicionais.
 
